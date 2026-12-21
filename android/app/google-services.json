@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "257270924333",
+    "project_id": "payflow-ai-e1aea",
+    "storage_bucket": "payflow-ai-e1aea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:257270924333:android:820a85f1f4248d5eeb64a4",
+        "android_client_info": {
+          "package_name": "com.example.payflow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwIQHe7qisaDuoym1dn-RWzXX1xCjepBw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

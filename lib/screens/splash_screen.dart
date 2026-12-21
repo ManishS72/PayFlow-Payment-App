@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:payflow/screens/home_screen.dart';
+import 'package:payflow/screens/onboarding_screen.dart';
 
 class SplashScreen extends StatelessWidget {
   const SplashScreen({super.key});
@@ -12,7 +13,11 @@ class SplashScreen extends StatelessWidget {
           gradient: LinearGradient(
             begin: Alignment.topLeft,
             end: Alignment.bottomRight,
-            colors: [Color(0xFF080D2B), Color(0xFF0B1035), Color(0xFF080B26)],
+            colors: [
+             Color(0xFF080D2B),
+             Color(0xFF0B1035), 
+             Color(0xFF080B26),
+             ],
           ),
         ),
 
@@ -118,9 +123,9 @@ class SplashScreen extends StatelessWidget {
 
                   ElevatedButton(
                     onPressed: () {
-                      Navigator.push(
+                      Navigator.pushReplacement(
                         context,
-                        MaterialPageRoute(builder: (context) => HomeScreen(),
+                        MaterialPageRoute(builder: (context) => OnboardingScreen(),
                         ),
                       );
                     },
