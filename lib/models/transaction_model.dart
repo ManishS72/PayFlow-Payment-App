@@ -5,8 +5,9 @@ class TransactionModel {
   final String type;
   final String status;
   final String date;
+  
 
- const TransactionModel({
+  const TransactionModel({
     required this.id,
     required this.title,
     required this.amount,
@@ -16,13 +17,13 @@ class TransactionModel {
   });
 
   factory TransactionModel.fromJson(Map<String, dynamic> json) {
-  return TransactionModel(
-    id: json['id'],
-    title: json['title'],
-    amount: (json['amount'] as num).toDouble(),
-    type: json['type'],
-    status: json['status'],
-    date: json['date'],
-  );
-}
+    return TransactionModel(
+      id: json['id'],
+      title: json['title'],
+      amount: (json['amount'] as num).toDouble(),
+      type: json['type'],
+      status: json['status'],
+      date: json['date'],
+    );
+  }
 }
